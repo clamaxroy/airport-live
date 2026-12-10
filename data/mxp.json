@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "airport": "MXP",
   "direction": "departures",
-  "fetchedAt": "2026-12-10T21:43:59.269711Z",
+  "fetchedAt": "2026-12-10T21:52:08.700538Z",
   "source": "Avionio.com",
   "airportTimezone": "Europe/Rome",
   "sourceUrl": "https://www.avionio.com/it/airport/mxp/departures",

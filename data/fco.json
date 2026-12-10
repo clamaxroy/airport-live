@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "airport": "FCO",
   "direction": "departures",
-  "fetchedAt": "2026-12-10T21:43:58.256748Z",
+  "fetchedAt": "2026-12-10T21:52:07.393655Z",
   "source": "Avionio.com",
   "airportTimezone": "Europe/Rome",
   "sourceUrl": "https://www.avionio.com/it/airport/fco/departures",
@@ -114,8 +114,8 @@
       "scheduledAt": "2026-12-10T21:00:00Z",
       "localTime": "22:00",
       "localDate": "10 dic",
-      "status": "Previsto 22:15",
-      "statusCode": "estimated"
+      "status": "Partito 22:23",
+      "statusCode": "departed"
     },
     {
       "flight": "OZ562",

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "airport": "DXB",
   "direction": "departures",
-  "fetchedAt": "2026-12-10T21:44:03.413812Z",
+  "fetchedAt": "2026-12-10T21:52:14.035054Z",
   "source": "Avionio.com",
   "airportTimezone": "Asia/Dubai",
   "sourceUrl": "https://www.avionio.com/it/airport/dxb/departures",

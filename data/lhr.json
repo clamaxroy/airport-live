@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "airport": "LHR",
   "direction": "departures",
-  "fetchedAt": "2026-12-10T21:44:02.360170Z",
+  "fetchedAt": "2026-12-10T21:52:12.681849Z",
   "source": "Avionio.com",
   "airportTimezone": "Europe/London",
   "sourceUrl": "https://www.avionio.com/it/airport/lhr/departures",

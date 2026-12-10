@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "airport": "BRI",
   "direction": "departures",
-  "fetchedAt": "2026-12-10T21:43:56.219988Z",
+  "fetchedAt": "2026-12-10T21:52:04.819045Z",
   "source": "Avionio.com",
   "airportTimezone": "Europe/Rome",
   "sourceUrl": "https://www.avionio.com/it/airport/bri/departures",
@@ -15,7 +15,7 @@
       "scheduledAt": "2026-12-10T21:05:00Z",
       "localTime": "22:05",
       "localDate": "10 dic",
-      "status": "Previsto 22:22",
+      "status": "Previsto 22:29",
       "statusCode": "estimated"
     },
     {
@@ -48,7 +48,7 @@
       "scheduledAt": "2026-12-10T21:25:00Z",
       "localTime": "22:25",
       "localDate": "10 dic",
-      "status": "Previsto 22:35",
+      "status": "Previsto 22:37",
       "statusCode": "estimated"
     },
     {
