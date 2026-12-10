@@ -1,0 +1,47 @@
+{
+  "updatedAt": "2026-12-10T21:44:03.914234+00:00",
+  "airports": {
+    "BRI": "Bari",
+    "BDS": "Brindisi",
+    "FCO": "Roma Fiumicino",
+    "MXP": "Milano Malpensa",
+    "LIN": "Milano Linate",
+    "NAP": "Napoli",
+    "LHR": "Londra Heathrow",
+    "DXB": "Dubai"
+  },
+  "results": {
+    "BRI": {
+      "ok": true,
+      "flights": 20
+    },
+    "BDS": {
+      "ok": true,
+      "flights": 18
+    },
+    "FCO": {
+      "ok": true,
+      "flights": 32
+    },
+    "MXP": {
+      "ok": true,
+      "flights": 25
+    },
+    "LIN": {
+      "ok": true,
+      "flights": 32
+    },
+    "NAP": {
+      "ok": true,
+      "flights": 21
+    },
+    "LHR": {
+      "ok": true,
+      "flights": 51
+    },
+    "DXB": {
+      "ok": true,
+      "flights": 37
+    }
+  }
+}
