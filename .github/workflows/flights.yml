@@ -1,0 +1,47 @@
+name: Update live departures
+on:
+  schedule:
+    - cron: '2-57/5 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/update_flights.py
+      - .github/workflows/flights.yml
+permissions:
+  contents: write
+concurrency:
+  group: airport-live-flight-data
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - name: Read public departure boards
+        run: python3 scripts/update_flights.py --output "$RUNNER_TEMP/airport-live-data"
+      - name: Publish shared flight cache
+        env:
+          PUBLISH_DIR: ${{ runner.temp }}/airport-live-publish
+          DATA_DIR: ${{ runner.temp }}/airport-live-data
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if git ls-remote --exit-code --heads origin flight-data >/dev/null; then
+            git fetch origin flight-data
+            git worktree add --detach "$PUBLISH_DIR" FETCH_HEAD
+          else
+            git worktree add --detach "$PUBLISH_DIR" HEAD
+            git -C "$PUBLISH_DIR" checkout --orphan flight-data
+            git -C "$PUBLISH_DIR" rm -rf .
+          fi
+          mkdir -p "$PUBLISH_DIR/data"
+          cp "$DATA_DIR/"*.json "$PUBLISH_DIR/data/"
+          git -C "$PUBLISH_DIR" add data
+          if ! git -C "$PUBLISH_DIR" diff --cached --quiet; then
+            git -C "$PUBLISH_DIR" commit -m 'Refresh Avionio departure cache'
+            git -C "$PUBLISH_DIR" push origin HEAD:refs/heads/flight-data
+          fi
