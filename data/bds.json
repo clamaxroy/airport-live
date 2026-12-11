@@ -2,66 +2,11 @@
   "schemaVersion": 1,
   "airport": "BDS",
   "direction": "departures",
-  "fetchedAt": "2026-12-10T21:52:06.070654Z",
+  "fetchedAt": "2026-12-11T08:37:41.811808Z",
   "source": "Avionio.com",
   "airportTimezone": "Europe/Rome",
   "sourceUrl": "https://www.avionio.com/it/airport/bds/departures",
   "flights": [
-    {
-      "flight": "FR3030",
-      "destination": "Trieste",
-      "destinationIata": "TRS",
-      "airline": "Ryanair",
-      "scheduledAt": "2026-12-11T04:45:00Z",
-      "localTime": "05:45",
-      "localDate": "11 dic",
-      "status": "Programmato",
-      "statusCode": "scheduled"
-    },
-    {
-      "flight": "FR3075",
-      "destination": "Roma",
-      "destinationIata": "FCO",
-      "airline": "Ryanair",
-      "scheduledAt": "2026-12-11T06:30:00Z",
-      "localTime": "07:30",
-      "localDate": "11 dic",
-      "status": "Programmato",
-      "statusCode": "scheduled"
-    },
-    {
-      "flight": "FR357",
-      "destination": "Venezia",
-      "destinationIata": "VCE",
-      "airline": "Ryanair",
-      "scheduledAt": "2026-12-11T06:35:00Z",
-      "localTime": "07:35",
-      "localDate": "11 dic",
-      "status": "Programmato",
-      "statusCode": "scheduled"
-    },
-    {
-      "flight": "FR2877",
-      "destination": "Milano",
-      "destinationIata": "BGY",
-      "airline": "Ryanair",
-      "scheduledAt": "2026-12-11T07:20:00Z",
-      "localTime": "08:20",
-      "localDate": "11 dic",
-      "status": "Programmato",
-      "statusCode": "scheduled"
-    },
-    {
-      "flight": "EC3516",
-      "destination": "Milano",
-      "destinationIata": "MXP",
-      "airline": "easyJet Europe",
-      "scheduledAt": "2026-12-11T07:50:00Z",
-      "localTime": "08:50",
-      "localDate": "11 dic",
-      "status": "Programmato",
-      "statusCode": "scheduled"
-    },
     {
       "flight": "FR7301",
       "destination": "Torino",
@@ -70,8 +15,8 @@
       "scheduledAt": "2026-12-11T08:20:00Z",
       "localTime": "09:20",
       "localDate": "11 dic",
-      "status": "Programmato",
-      "statusCode": "scheduled"
+      "status": "Previsto 09:20",
+      "statusCode": "estimated"
     },
     {
       "flight": "FR978",
@@ -202,6 +147,83 @@
       "scheduledAt": "2026-12-11T22:10:00Z",
       "localTime": "23:10",
       "localDate": "11 dic",
+      "status": "Programmato",
+      "statusCode": "scheduled"
+    },
+    {
+      "flight": "FR2859",
+      "destination": "Milano",
+      "destinationIata": "BGY",
+      "airline": "Ryanair",
+      "scheduledAt": "2026-12-12T05:15:00Z",
+      "localTime": "06:15",
+      "localDate": "12 dic",
+      "status": "Programmato",
+      "statusCode": "scheduled"
+    },
+    {
+      "flight": "FR357",
+      "destination": "Venezia",
+      "destinationIata": "VCE",
+      "airline": "Ryanair",
+      "scheduledAt": "2026-12-12T06:35:00Z",
+      "localTime": "07:35",
+      "localDate": "12 dic",
+      "status": "Programmato",
+      "statusCode": "scheduled"
+    },
+    {
+      "flight": "FR3775",
+      "destination": "Bologna",
+      "destinationIata": "BLQ",
+      "airline": "Ryanair",
+      "scheduledAt": "2026-12-12T06:45:00Z",
+      "localTime": "07:45",
+      "localDate": "12 dic",
+      "status": "Programmato",
+      "statusCode": "scheduled"
+    },
+    {
+      "flight": "FR978",
+      "destination": "Milano",
+      "destinationIata": "MXP",
+      "airline": "Ryanair",
+      "scheduledAt": "2026-12-12T06:55:00Z",
+      "localTime": "07:55",
+      "localDate": "12 dic",
+      "status": "Programmato",
+      "statusCode": "scheduled"
+    },
+    {
+      "flight": "FR8826",
+      "destination": "Torino",
+      "destinationIata": "TRN",
+      "airline": "Ryanair",
+      "scheduledAt": "2026-12-12T07:15:00Z",
+      "localTime": "08:15",
+      "localDate": "12 dic",
+      "status": "Programmato",
+      "statusCode": "scheduled"
+    },
+    {
+      "flight": "FR8279",
+      "destination": "Pisa",
+      "destinationIata": "PSA",
+      "airline": "Ryanair",
+      "scheduledAt": "2026-12-12T09:30:00Z",
+      "localTime": "10:30",
+      "localDate": "12 dic",
+      "status": "Programmato",
+      "statusCode": "scheduled"
+    },
+    {
+      "flight": "FR3075",
+      "destination": "Roma",
+      "destinationIata": "FCO",
+      "airline": "Ryanair",
+      "scheduledAt": "2026-12-12T12:00:00Z",
+      "localTime": "13:00",
+      "localDate": "12 dic",
       "status": "Programmato",
       "statusCode": "scheduled"
     }
