@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "airport": "BDS",
   "direction": "departures",
-  "fetchedAt": "2026-12-11T08:37:41.811808Z",
+  "fetchedAt": "2026-12-11T08:38:27.136337Z",
   "source": "Avionio.com",
   "airportTimezone": "Europe/Rome",
   "sourceUrl": "https://www.avionio.com/it/airport/bds/departures",

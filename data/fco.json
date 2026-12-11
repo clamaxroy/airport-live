@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "airport": "FCO",
   "direction": "departures",
-  "fetchedAt": "2026-12-11T08:37:43.196830Z",
+  "fetchedAt": "2026-12-11T08:38:28.227748Z",
   "source": "Avionio.com",
   "airportTimezone": "Europe/Rome",
   "sourceUrl": "https://www.avionio.com/it/airport/fco/departures",

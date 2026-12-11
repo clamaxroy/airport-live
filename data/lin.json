@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "airport": "LIN",
   "direction": "departures",
-  "fetchedAt": "2026-12-11T08:37:45.832603Z",
+  "fetchedAt": "2026-12-11T08:38:30.311871Z",
   "source": "Avionio.com",
   "airportTimezone": "Europe/Rome",
   "sourceUrl": "https://www.avionio.com/it/airport/lin/departures",

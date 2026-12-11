@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "airport": "BRI",
   "direction": "departures",
-  "fetchedAt": "2026-12-11T08:37:40.563125Z",
+  "fetchedAt": "2026-12-11T08:38:26.161052Z",
   "source": "Avionio.com",
   "airportTimezone": "Europe/Rome",
   "sourceUrl": "https://www.avionio.com/it/airport/bri/departures",
