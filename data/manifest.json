@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T08:38:34.057951+00:00",
+  "updatedAt": "2026-12-11T14:22:12.865828+00:00",
   "airports": {
     "BRI": "Bari",
     "BDS": "Brindisi",
@@ -13,35 +13,35 @@
   "results": {
     "BRI": {
       "ok": true,
-      "flights": 40
+      "flights": 42
     },
     "BDS": {
       "ok": true,
-      "flights": 20
+      "flights": 40
     },
     "FCO": {
       "ok": true,
-      "flights": 63
+      "flights": 51
     },
     "MXP": {
       "ok": true,
-      "flights": 40
+      "flights": 33
     },
     "LIN": {
       "ok": true,
-      "flights": 34
+      "flights": 39
     },
     "NAP": {
       "ok": true,
-      "flights": 38
+      "flights": 42
     },
     "LHR": {
       "ok": true,
-      "flights": 41
+      "flights": 51
     },
     "DXB": {
       "ok": true,
-      "flights": 29
+      "flights": 35
     }
   }
 }
